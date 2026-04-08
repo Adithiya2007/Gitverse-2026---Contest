@@ -6,4 +6,11 @@ You have completed your work on a feature branch and want to contribute it to th
 Explain the steps and Git commands required to push your branch to the remote repository and create a Pull Request. Also mention what happens if your branch is not up to date with the remote main branch.
 
 Your solution:
-
+1:To create a new branch,do
+git checkout -b file1
+2:Now,you are in file1 branch in the local repo,next once you altered the contents of your project folder, you should stage it,commit it and push it to the github repo,
+git add .
+git commit -m"<message>"
+git push origin file1
+3:to create a pull request,go to your repo, and go to pull request,if you choose base-branch as main and compare branch as file1 you'll see a button "Compare & pull request",click that and add your pull request.
+4:if our branch is not up to date means sometimes we may encounter some conflicts when we do pull request.
